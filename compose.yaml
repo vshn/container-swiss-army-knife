@@ -73,7 +73,7 @@ services:
   kafka:
     # apache/kafka: setting ANY KAFKA_* env var drops the bundled default
     # single-node config, so the full minimal KRaft set must be provided.
-    image: apache/kafka:4.3.2
+    image: apache/kafka:4.4.0
     environment:
       KAFKA_NODE_ID: "1"
       KAFKA_PROCESS_ROLES: broker,controller
