@@ -64,7 +64,7 @@ RUN apt-get update \
   && apt-get clean
 
 # renovate: datasource=github-releases depName=kubernetes-sigs/cri-tools
-ARG CRICTL_VERSION=1.31.1
+ARG CRICTL_VERSION=1.37.0
 RUN curl -fsSL \
   "https://github.com/kubernetes-sigs/cri-tools/releases/download/v${CRICTL_VERSION}/crictl-v${CRICTL_VERSION}-linux-amd64.tar.gz" \
   -o /tmp/crictl.tar.gz \
