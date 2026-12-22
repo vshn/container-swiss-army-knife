@@ -48,6 +48,7 @@ RUN apt-get update \
     python3-pcp \
     redis-tools \
     screen \
+    sqlite3 \
     sqv \
     strace \
     tar \
